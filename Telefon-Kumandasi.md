@@ -1,6 +1,6 @@
 # 📲 Telefon = Kumanda
 
-Telefon veya tablet uygulaması, aynı Wi-Fi ağındaki RedoX TV 2 (TV APK'sı) için kumandaya dönüşür.
+Telefon veya tablet uygulaması, aynı Wi-Fi ağındaki RedoX TV (TV APK'sı) için kumandaya dönüşür.
 
 ## 1) Eşleştirme
 
@@ -14,7 +14,7 @@ Eşleşme sonrası telefon, TV'nin verdiği rastgele bir **erişim anahtarını*
 
 ## 2) Kumanda ekranı
 
-<p align="center"><img src="https://raw.githubusercontent.com/ByReoxXx/RedoX-TV-2/main/docs/screenshots/phone/08-kumanda.jpg" alt="Telefondaki kumanda ekranı" width="280"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ByReoxXx/RedoX-TV/main/docs/screenshots/phone/08-kumanda.jpg" alt="Telefondaki kumanda ekranı" width="280"></p>
 
 - **Yön tuşları + OK, Geri, Menü** (TV'de Menü, kanal kartında `OK` basılı tutmayla aynı kısayoldur; Chromecast kumandasında Menü tuşu olmadığı için uygulama onu şart koşmaz)
 - **Ses −/+** (TV'nin medya sesi; mevcut seviye gösterilir)
@@ -31,4 +31,4 @@ Telefondaki bir kanalı TV'ye göndermek için: kanala **uzun basın → TV'de o
 
 - TV listede görünmüyor: iki cihaz aynı ağda mı? Bazı yönlendiriciler istemci yalıtımı yapar (misafir ağı); **Adresi elle gir** deneyin.
 - "TV'ye ulaşılamadı": TV uyku modunda olabilir; uygulamayı açın. IP adresi değiştiyse yeniden eşleştirin.
-- Eski RedoX TV bu özelliği desteklemez; yalnızca **RedoX TV 2** TV APK'sı kumanda sunucusu çalıştırır.
+- İlk RedoX TV (v1.x) bu özelliği desteklemez; yalnızca bu uygulamanın **TV APK'sı** kumanda sunucusu çalıştırır.
